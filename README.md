@@ -1,39 +1,44 @@
-# T3 Code 四模型静态角色主题
+# T3 Code 四模型夜景插画主题
 
-## 角色与素材来源
+## 角色来源与三档预览
 
-| 角色 | 来源项目 | 原始素材 | 主题色 |
+每格链接指向对应的原始素材或作者原帖。矩阵图使用同一套主题配置在 Chromium 中渲染。
+
+| 模型家族 | Low · 低 | Medium · 中 | High · 高 |
 | --- | --- | --- | --- |
-| Gemini 娘 | [OrangeOrcaDraws/gemini-chan-antigravity-pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | [idle_01.png](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/blob/611002de167280cae9e54e66ae85d873e7fad49b/assets/states/idle_01.png) | 蓝紫 |
-| GPT 白龙娘 | [OrangeOrcaDraws/gpt-chan-codex-pet](https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet) | [idle.webp](https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet/blob/6d2effb73025b4b8f68bef6a52dd988cd2458f6c/docs/images/idle.webp) | 银紫 |
-| Claude 大小姐 | [OrangeOrcaDraws/gemini-chan-antigravity-pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | [idle_01.png](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/blob/611002de167280cae9e54e66ae85d873e7fad49b/assets/characters/claude/states/idle_01.png) | 暖橙 |
-| DeepSeek 大肥鱼 | [1190fasheqi/dafeiyu-pet](https://github.com/1190fasheqi/dafeiyu-pet) | [正面.png](https://github.com/1190fasheqi/dafeiyu-pet/blob/5b0e01856116bd2bae82df1f43c32faa5f056196/sprites/%E6%AD%A3%E9%9D%A2.png) | 深海蓝 |
+| Gemini | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/Gemini-Chibi.png) | [OrangeOrcaDraws · Helium](https://github.com/OrangeOrcaDraws/gemini-chan-theme/blob/2562cf97288747505868e1bbd8f9275ed8e73e0b/assets/home-helium.webp) | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/Gemini-Girl.png) |
+| Claude | [OrangeOrcaDraws · 站姿](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/blob/611002de167280cae9e54e66ae85d873e7fad49b/assets/characters/claude/states/idle_01.png) | [Claude 大小姐的日记本 · 阅读](https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/full-body/pose_read_book.png) | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/Claude-Girl.png) |
+| GPT | [Isk 真白 · 流口水](https://x.com/iskunzhenbai/status/2131801701833437679) | [WPH666-py · 白龙娘](https://github.com/WPH666-py/AI-Family-Skin-Suit3/blob/aae8e994d34bb77455d105fc5174e9acd58a47cd/assets/01-dragon.jpg) | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/ChatGPT-Girl.png) |
+| DeepSeek | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/DeepSeek-Chibi.png) | [AnimaVN · 捧碗](https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/09.webp) | [ApprenTice](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/DeepSeek-Girl.png) |
 
-> **原始许可**　各项素材沿用来源项目的原始许可。Gemini 和 Claude 美术由 [@OrangeOrcaDraws](https://github.com/OrangeOrcaDraws) 创作，非商业使用和分享须署名，商业使用需取得作者许可。详见[上游说明](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet#license)。
->
-> 许可原文　[Gemini 与 Claude](licenses/gemini-chan-antigravity-pet.LICENSE) · [GPT](licenses/gpt-chan-codex-pet.LICENSE) · [DeepSeek](licenses/dafeiyu-pet.LICENSE)
+**各项素材沿用原始许可。** 角色原型、设定图、配色参考和改编说明见[署名与许可](#署名与许可)。[初版四角色来源与预览](CLASSIC.md)
 
-![从左到右依次为 Gemini、GPT、Claude、DeepSeek 的静态角色与背景效果](preview.jpg)
-
-T3 Code 切换模型时，右侧角色、聊天背景、侧栏和输入框同步换色。四个角色共用一张约 178 KiB 的静态 WebP。GPT 取自待机动画首帧。主题不运行脚本、不轮询模型，也不播放动画。
+[![四行依次是 Gemini、Claude、GPT 和 DeepSeek，每行从左至右为 Low、Medium、High](matrix.jpg)](matrix.jpg)
 
 ## 安装
 
-1. [下载仓库 ZIP](https://github.com/ninehills/t3code-model-companions/archive/refs/heads/main.zip) 并解压。
-2. 将 [model-companions.json](model-companions.json) 和 [model-companions.webp](model-companions.webp) 一起复制到 T3 Code 的主题目录。本机 macOS 默认目录为 `~/.t3/userdata/themes/`。保留两个文件的同名部分。
-3. 打开 T3 Code 的「设置 → 主题」，选择「四种模型 · 静态角色」和深色模式。若列表未刷新，重新打开 T3 Code。
+1. [下载 ZIP](https://github.com/ninehills/t3code-model-companions/archive/refs/heads/main.zip) 并解压。
+2. 将 [model-nocturne.json](model-nocturne.json) 和 [model-nocturne.webp](model-nocturne.webp) 一起复制到 T3 Code 主题目录。macOS 默认目录为 `~/.t3/userdata/themes/`。更新时同时替换两个文件。
+3. 打开 T3 Code 设置中的「主题」，选择「四模型 · 夜景插画」和深色模式。若列表未刷新，重新打开 T3 Code。
 
-## 匹配规则
+## 切换规则
 
-主题通过 CSS 匹配模型选择按钮的 `aria-label`，忽略英文大小写。匹配范围仅限模型选择按钮，聊天正文不参与匹配。
+模型家族决定配色和角色。思考等级决定立绘、大小和背景光效。Gemini 各型号共用同一套三档规则。右侧会话详情展开时，角色移到卡片下方。
 
-| 模型 | 匹配关键词 |
+| 档位 | 思考等级 |
 | --- | --- |
-| Gemini | Gemini、双子座 |
-| GPT | GPT、Codex、OpenAI、o3-mini、o4-mini |
-| Claude | Claude、Sonnet、Opus、Haiku、Anthropic、克劳德 |
-| DeepSeek | DeepSeek、Deep-Seek、Deep Seek、Deep_Seek、深度求索、大肥鱼 |
+| Low | None、Off、Minimal、Low |
+| Medium | Medium，或界面未显示等级 |
+| High | High、Extra High、XHigh、Max、Ultra 等 |
 
-未匹配时隐藏角色，保留深蓝色背景。同一窗口若同时匹配多个系列，按 DeepSeek、Claude、Gemini、GPT 的顺序优先显示。右侧会话详情卡片展开时，角色自动移到卡片下方。
+主题通过 CSS 读取模型选择按钮的 `aria-label` 和等级图标 `data-composer-effort-glyph`。文字优先，图标按亮起的格数映射。具体档位由模型提供方决定。未知家族隐藏立绘。12 张透明立绘共用一张约 926 KiB 的静态 WebP。
 
-主题依赖 T3 Code 的界面属性。若升级后角色消失，请检查模型选择按钮是否仍提供 `data-chat-provider-model-picker` 和包含模型名称的 `aria-label`。
+## 署名与许可
+
+- **ApprenTice** 的六张插画由 [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/blob/18b5a94e38b193fa44873486394e6b50659ee67f/THIRD_PARTY_NOTICES.md) 收录，参考 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) 的角色设计。DeepSeek 原型为[上善无形](https://www.pixiv.net/users/62155430)的「溟月」。[原作者授权说明](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/README.md)
+- **OrangeOrcaDraws** 创作了 Gemini 壁纸与 Claude 站姿。夜景配色参考 [Carbon](https://github.com/OrangeOrcaDraws/gemini-chan-theme/blob/2562cf97288747505868e1bbd8f9275ed8e73e0b/themes/gemini-carbon.json)、[Neon](https://github.com/OrangeOrcaDraws/gemini-chan-theme/blob/2562cf97288747505868e1bbd8f9275ed8e73e0b/themes/gemini-neon.json) 和 [Helium](https://github.com/OrangeOrcaDraws/gemini-chan-theme/blob/2562cf97288747505868e1bbd8f9275ed8e73e0b/themes/gemini-helium.json)。[壁纸授权说明](https://github.com/OrangeOrcaDraws/gemini-chan-theme/blob/2562cf97288747505868e1bbd8f9275ed8e73e0b/README.md#license--credits) · [配置许可](licenses/gemini-chan-theme.LICENSE) · [桌宠素材条款](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet#license)
+- **Claude 中档**　素材：Claude大小姐的日记本（[opsCar/claude-daxiaojie-assets](https://github.com/opsCar/claude-daxiaojie-assets)）· 角色设定：ZipZipPipe（胖次狐）· 设定图：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) · CC BY-NC-SA 4.0。
+- **GPT** 低档取自 [Isk 真白原帖](https://x.com/iskunzhenbai/status/2131801701833437679) 的角色区域，未查到单独的再分发声明。中档来自 [WPH666-py](https://github.com/WPH666-py/AI-Family-Skin-Suit3)，附[上游项目许可](licenses/AI-Family-Skin-Suit3.LICENSE)。
+- **DeepSeek 中档**　原型为上善无形的「溟月」，女仆造型由 [ZipZipPipe](https://www.pixiv.net/artworks/148186519) 设计，AnimaVN 绘制表情差分。[原始署名与授权](https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt)
+
+本主题对部分素材裁切、分离背景，并将立绘缩放、排列为静态图集。采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 的素材及相应改编沿用该许可，分享时须署名、注明改动、限非商业用途并以相同方式共享。其他素材按各自作者的条款使用。
