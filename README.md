@@ -9,7 +9,9 @@
 | Claude 大小姐 | [OrangeOrcaDraws/gemini-chan-antigravity-pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | [idle_01.png](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet/blob/611002de167280cae9e54e66ae85d873e7fad49b/assets/characters/claude/states/idle_01.png) | 暖橙 |
 | DeepSeek 大肥鱼 | [1190fasheqi/dafeiyu-pet](https://github.com/1190fasheqi/dafeiyu-pet) | [正面.png](https://github.com/1190fasheqi/dafeiyu-pet/blob/5b0e01856116bd2bae82df1f43c32faa5f056196/sprites/%E6%AD%A3%E9%9D%A2.png) | 深海蓝 |
 
-> **美术授权**　Gemini 和 Claude 插画来自 [@OrangeOrcaDraws](https://github.com/OrangeOrcaDraws)。按[上游授权说明](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet#license)，非商业使用及分享须保留署名，商业使用请先取得作者许可。主题代码采用 [MIT](LICENSE)，角色素材分别遵循[来源项目的许可](licenses/)。
+> **原始许可**　各项素材沿用来源项目的原始许可。Gemini 和 Claude 美术由 [@OrangeOrcaDraws](https://github.com/OrangeOrcaDraws) 创作，非商业使用和分享须署名，商业使用需取得作者许可。详见[上游说明](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet#license)。
+>
+> 许可原文　[Gemini 与 Claude](licenses/gemini-chan-antigravity-pet.LICENSE) · [GPT](licenses/gpt-chan-codex-pet.LICENSE) · [DeepSeek](licenses/dafeiyu-pet.LICENSE)
 
 ![从左到右依次为 Gemini、GPT、Claude、DeepSeek 的静态角色与背景效果](preview.jpg)
 
