@@ -33,6 +33,21 @@
 
 主题通过 CSS 读取模型选择按钮的 `aria-label` 和等级图标 `data-composer-effort-glyph`。文字优先，图标按亮起的格数映射。具体档位由模型提供方决定。未知家族隐藏立绘。12 张透明立绘共用一张约 926 KiB 的静态 WebP。
 
+## 运行状态流光
+
+会话运行期间，主题通过纯 CSS `@property` 与 `conic-gradient` 镂空边框渲染旋转流光，颜色随当前模型配色自动切换：
+
+- **侧边栏运行中会话**：匹配 `data-sidebar-section="working"` 或包含运行状态图标 `svg.lucide-circle-dashed` 的 `[data-thread-item]`，在 `[data-sidebar-row]` 边缘渲染流光边框，并让状态图标轻缓旋转；当线程分组或项目文件夹收起（`aria-expanded="false"`）且右侧汇总状态为运行中时，流光自动切换至该分组头部。
+- **当前运行中对话**：匹配停止生成按钮、`[data-streaming]`、`[data-timeline-row-kind="working" / "work-live"]` 或侧边栏当前激活且处于运行态的会话，在 `[data-slot="composer-host"]` 边缘渲染流光边框，背景星环同步呼吸。
+- **减弱动态效果**：系统开启 `prefers-reduced-motion: reduce` 时停止旋转动画，保留静态高亮边框。
+
+## 侧边栏分组暗色马卡龙配色
+
+深色模式下，主题在 `.group/thread-group`（分组头部）与 `[data-thread-item]::before`（组内成员背景层）局部覆写全套 18 种 Tailwind `--color-<color>-400` 变量为等明度、低饱和的暗色马卡龙色：
+
+- **作用域隔离**：组内成员仅在 `::before` 伪元素上覆写色板变量，不继承给行内 PR、Issue 与状态图标。
+- **视觉层次**：分组头部背景混色比例提升至 `14%`，组内成员保持 `10%`，并为分组 Lucide 图标添加柔和微光。
+
 ## 署名与许可
 
 - **ApprenTice** 的六张插画由 [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/blob/18b5a94e38b193fa44873486394e6b50659ee67f/THIRD_PARTY_NOTICES.md) 收录，参考 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597) 的角色设计。DeepSeek 原型为[上善无形](https://www.pixiv.net/users/62155430)的「溟月」。[原作者授权说明](https://github.com/Apprentice-Geo/AI-Fanworks/blob/ee1f5176710f3bcfd60ee5cb0af00f77ed96748e/ApprenTice/AI-Girls-and-Chibis/README.md)
