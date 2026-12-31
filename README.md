@@ -37,8 +37,8 @@
 
 会话运行期间，主题通过纯 CSS `@property` 与 `conic-gradient` 镂空边框渲染旋转流光，颜色随当前模型配色自动切换：
 
-- **侧边栏运行中会话**：匹配 `data-sidebar-section="working"` 或包含运行状态图标 `svg.lucide-circle-dashed` 的 `[data-thread-item]`，在 `[data-sidebar-row]` 边缘渲染流光边框，并让状态图标轻缓旋转；当线程分组或项目文件夹收起（`aria-expanded="false"`）且右侧汇总状态为运行中时，流光自动切换至该分组头部。
-- **当前运行中对话**：匹配停止生成按钮、`[data-streaming]`、`[data-timeline-row-kind="working" / "work-live"]` 或侧边栏当前激活且处于运行态的会话，在 `[data-slot="composer-host"]` 边缘渲染流光边框，背景星环同步呼吸。
+- **侧边栏进行中会话**：匹配 `data-sidebar-section="working"` 或包含运行/等待状态图标（`svg.lucide-circle-dashed`、`svg.lucide-circle-dot-dashed`）的 `[data-thread-item]`，在 `[data-sidebar-row]` 边缘渲染流光边框并保持文字全亮，状态图标轻缓旋转；当线程分组或项目文件夹收起（`aria-expanded="false"`）且右侧汇总状态为运行中或等待中时，流光自动切换至该分组头部。
+- **当前进行中对话**：匹配停止生成按钮、`[data-streaming]`、`[data-timeline-row-kind="working" / "work-live"]`、后台任务等待/运行条（`[data-thread-now-line="true"]` 内的 `svg.lucide-terminal` / `svg.lucide-circle-dashed`）或侧边栏当前激活且处于运行/等待态的会话，在 `[data-slot="composer-host"]` 边缘渲染流光边框，背景星环同步呼吸。
 - **减弱动态效果**：系统开启 `prefers-reduced-motion: reduce` 时停止旋转动画，保留静态高亮边框。
 
 ## 侧边栏分组暗色马卡龙配色
